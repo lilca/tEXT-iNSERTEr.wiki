@@ -1,1 +1,1 @@
-&lt;Begin word> ref=<File path>|<Configuration value>[convert="base64"]<End word>
+**&lt;Begin word>** ref=&lt;File path>|&lt;Configuration value>[convert="base64"]&lt;End word>
