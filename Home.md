@@ -220,3 +220,7 @@ If you prefer `tir`, please use and improvement(e.g. Pull Requests).
 About license
 ===
 Under review.
+
+Copyright
+===
+tir was originally designed and developed by Masayuki Ise (lilca) in 2014.
