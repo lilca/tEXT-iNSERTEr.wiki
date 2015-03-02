@@ -4,7 +4,6 @@ Contents
 * [What's 'tir' and 'tirc'?](whats-tir)
 * [Install](install)
 * [Syntax](syntax)
-* [What's 'tir'?](whats-tir)
 * [Help mode](help-mode)
 * [Case examples](case-examples)
   * [1. Into a HTML file, inserting HTML files](1-into-a-html-file-inserting-html-files)
