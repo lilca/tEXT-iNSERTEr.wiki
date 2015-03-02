@@ -4,9 +4,8 @@ Format
 
 Dependency
 ===
-{|
-|-Reference|Default|
-|-Local file|Reference file|
-|-Config value|Config file|
-|-Shell script|-none-|
-|}
+|: Reference :|: Default :|
+| ----------- | -------------- |
+| Local file  | Reference file |
+| Config value| Config file    |
+| Shell script| -none-         |
