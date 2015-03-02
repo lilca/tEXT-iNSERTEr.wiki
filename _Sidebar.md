@@ -11,4 +11,4 @@ Contents
   * [3. Inserting config values](home#3-inserting-config-values)
 * [Deference of `sed` command](home#deference-of-sed-command)
 * [About license](home#about-license)
-* [Copyright](home#copyright)
+* [Copyright](#copyright|home)
