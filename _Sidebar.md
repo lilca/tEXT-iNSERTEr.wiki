@@ -5,7 +5,7 @@ Contents
 * [Install](install)
 * [Syntax](syntax)
 * [Help mode](help-mode)
-* [Case examples]
+* Case examples
   * [1. Into a HTML file, inserting HTML files](1-into-a-html-file-inserting-html-files)
   * [2. Multi-File & Nesting](2-multi-file--nesting)
   * [3. Inserting config values](3-inserting-config-values)
