@@ -4,8 +4,8 @@ Format
 
 Dependency
 ===
-| Reference   | Default        |
-| ----------- | -------------- |
-| Local file  | Reference file |
-| Config value| Config file    |
-| Shell script| -none-         |
+| Reference   | Example      | Default        |
+| ----------- | ------------ | -------------- |
+| Local file  | ./sub.html   | Reference file |
+| Config value| #[main]title | Config file    |
+| Shell script| >ls          | -none-         |
