@@ -1,7 +1,8 @@
 Syntax
 ===
 ```
-$ tir <input file> [-o <output file>] [-bw <beginning word>] [-ew <ending word>] [-y] [-makefile] [-cfg <config file>] [-h]
+$ tir <input file> [-o <output file>] [-y] [-makefile]
+      [-bw <beginning word>] [-ew <ending word>] [-cfg <config file>] [-h]
 ```
 ```
 $ tirc <target directory>
