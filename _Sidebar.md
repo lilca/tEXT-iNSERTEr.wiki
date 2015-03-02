@@ -1,7 +1,7 @@
 Contents
 ===
 * [What's 'tir' and 'tirc'?](home#whats-tir)
-* [Install](home#install)
+* [Install](install)
 * [Syntax](home#syntax)
 * [What's 'tir'?](home#whats-tir)
 * [Help](home#help)
