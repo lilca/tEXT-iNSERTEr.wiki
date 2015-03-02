@@ -8,16 +8,6 @@ What's 'tir' and 'tirc'?
 `tirc` is a shell script for building Makefile of specified tir-file with using `tir` command.  
 
 
-Help
-===
-
-```
-$ tir
-```
-or
-```
-$ tir -h
-```
 
 Case examples
 ===
