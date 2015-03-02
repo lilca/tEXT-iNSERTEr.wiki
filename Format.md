@@ -4,7 +4,7 @@ Format
 
 Dependency
 ===
-| Reference   | Example      | Default        |
+| Reference target  | Example      | Default        |
 | ----------- | ------------ | -------------- |
 | Local file  | ./sub.html   | Reference file |
 | Config value| #[main]title | Config file    |
