@@ -4,7 +4,7 @@ Format
 
 Dependency
 ===
-|: Reference :|: Default :|
+| Reference   | Default        |
 | ----------- | -------------- |
 | Local file  | Reference file |
 | Config value| Config file    |
