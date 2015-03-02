@@ -13,6 +13,7 @@ Contents
   * [3. Inserting config values](#3-inserting-config-values)
 * [Deference of `sed` command](#deference-of-sed-command)
 * [About license](#about-license)
+* [Copyright](#copyright)
  
 What's 'tir' and 'tirc'?
 ===
