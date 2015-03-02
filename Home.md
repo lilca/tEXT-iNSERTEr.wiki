@@ -1,6 +1,4 @@
-Welcome to the tir wiki!
-
-tir (tEXT iNSERTEr)
+Welcome to the tir (tEXT iNSERTEr) wiki!
 ===
 Contents
 ===
