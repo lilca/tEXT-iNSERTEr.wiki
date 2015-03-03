@@ -9,4 +9,3 @@ Contents
   * [2. Multi-File & Nesting](2. Multi-File & Nesting)
   * [3. Inserting config values](3. Inserting config values)
 * [Deference of `sed` command](Deference of sed command)
-* [About license](about-license)
