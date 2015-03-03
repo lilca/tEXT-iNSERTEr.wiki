@@ -1,3 +1,0 @@
-About license
-===
-Under review.
