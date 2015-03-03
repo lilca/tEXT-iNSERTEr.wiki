@@ -9,4 +9,4 @@ Welcome to the 'tEXT iNSERTEr' wiki!
 
 Copyright
 ===
-tir was originally designed and developed by Masayuki Ise (lilca) in 2014.
+tEXT iNSERTEr was originally designed and developed by Masayuki Ise (lilca) in 2014.
