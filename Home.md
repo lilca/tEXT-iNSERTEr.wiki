@@ -1,4 +1,4 @@
-Welcome to the tir (tEXT iNSERTEr) wiki!
+Welcome to the 'tEXT iNSERTEr' wiki!
 ===
  
 What's 'tir' and 'tirc'?
