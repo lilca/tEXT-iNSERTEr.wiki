@@ -1,4 +1,4 @@
-[日本語](README_jp.md)
+[ドキュメント]
 What's tEXT-iNSERTEr
 ===
 
