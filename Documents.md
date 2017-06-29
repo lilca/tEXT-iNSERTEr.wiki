@@ -1,5 +1,5 @@
-[日本語版](ドキュメント)
 What's tEXT-iNSERTEr
+# [日本語版はこちら](ドキュメント)
 ===
 
 tEXT-iNSERTEr is the tools for inserting reference file as text data to the specified place in text file.  
