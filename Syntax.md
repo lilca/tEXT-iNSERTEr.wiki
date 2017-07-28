@@ -9,4 +9,4 @@ $ tir <input file> [-o <output file>] [-y] [-makefile]
 $ tirc <target directory>
 ```
 
-[back to Contents](contents.md)
+[Back to the Contents](Contents)
