@@ -9,6 +9,6 @@ Contents
   * [3. Inserting config values](Example3)
 * [Deference of `sed` command](deference-of-sed-command.md)
 
--[Note](Note)
+-[Note](Draft)
 
 [Back to the Top](Documents)
