@@ -1,7 +1,6 @@
 Case examples
 ===
-[back to Contents](contents.md)
-
+[Back to the Contents](Contents)
 
 ##1. Into a HTML file, inserting HTML files
 
@@ -62,4 +61,4 @@ Explanations:
  * When `base64` was set in `convert` attribute, reference file is inserted with `base64`.
  * Current date was inserted into h2 tag by the reference of `>date`
 
-[back to Contents](contents.md)
+[Back to the Contents](Contents)
