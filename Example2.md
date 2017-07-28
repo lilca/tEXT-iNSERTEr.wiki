@@ -1,6 +1,6 @@
 Case examples
 ===
-[back to Contents](contents.md)
+[Back to the Contents](Contents)
 
 ##2. Multi-File & Nesting
 
@@ -73,4 +73,4 @@ Explanations:
  * 'tirc' built Makefile for 'tir' files in the specified directory.(Caution about the overwriting Makefile)
  * A html tag '&lt;h1&gt;Hey!&lt;/h1&gt;' has achieved description of the nesting structure.
 
-[back to Contents](contents.md)
+[Back to the Contents](Contents)
