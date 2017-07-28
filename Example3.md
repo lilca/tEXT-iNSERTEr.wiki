@@ -1,6 +1,6 @@
 Case examples
 ===
-[back to Contents](contents.md)
+[Back to the Contents](Contents)
 
 ##3. Inserting config values
 
@@ -58,4 +58,4 @@ result(test.html)
 Explanations:
  * Defined value by the configuration file has been expanded to the location described as "#[strings]page_tile"(or "#content").
 
-[back to Contents](contents.md)
+[Back to the Contents](Contents)
