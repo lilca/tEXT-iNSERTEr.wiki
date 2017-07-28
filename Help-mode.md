@@ -9,4 +9,4 @@ or
 $ tir -h
 ```
 
-[back to Contents](contents.md)
+[Back to the Contents](Contents)
