@@ -1,14 +1,14 @@
 Contents
 ===
-* [Install](install.md)
-* [Syntax](syntax.md)
-* [Help mode](help-mode.md)
+* [Install](Install)
+* [Syntax](Syntax)
+* [Help mode](Help mode)
 * Case examples
-  * [1. Into a HTML file, inserting HTML files](example1.md)
-  * [2. Multi-File & Nesting](example2.md)
-  * [3. Inserting config values](example3.md)
+  * [1. Into a HTML file, inserting HTML files](Example1)
+  * [2. Multi-File & Nesting](Example2)
+  * [3. Inserting config values](Example3)
 * [Deference of `sed` command](deference-of-sed-command.md)
 
--[Note](note.md)
+-[Note](Note)
 
 [Back to the Top](Documents)
