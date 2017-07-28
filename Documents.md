@@ -21,4 +21,4 @@ tEXT-iNSERTEr was originally designed and developed by Masayuki Ise (lilca) in 2
 
 Documents
 ===
-[Please see 'doc' directory.](doc/contents.md)
+[Please see 'doc' directory.](Documents)
