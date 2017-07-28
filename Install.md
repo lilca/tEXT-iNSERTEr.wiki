@@ -4,4 +4,4 @@ Install
 $ sudo make install
 ```
 
-[back to Contents](contents.md)
+[Back to the Contents](Contents)
