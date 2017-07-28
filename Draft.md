@@ -10,4 +10,4 @@ Dependency
 | Config value| #[main]title | Config file    |
 | Shell script| >ls          | -none-         |
 
-[back to Contents](contents.md)
+[Back to the Contents](Contents)
