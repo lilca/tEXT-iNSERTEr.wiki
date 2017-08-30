@@ -7,16 +7,16 @@ tir [options] <input file>
 Option
 ===
 ```
-|columns||
+|columns|d|
 |---|---|
-|-bw beginning-word||
-|-cfg config-file||
-|-ew ending-word||
-|-h||
-|-makefile||
-|-o output-file||
-|-y||
-|input file||
+|-bw beginning-word|d|
+|-cfg config-file|d|
+|-ew ending-word|d|
+|-h|d|
+|-makefile|d|
+|-o output-file|d|
+|-y|d|
+|input file|d|
 ```
 
 tirc
