@@ -4,6 +4,7 @@ tir
 tir [options] <input file>
 ```
 
+|columns|カラム2|
 |---|---|
 |あいうえおかきくけこ|改行したくない文章|
 
