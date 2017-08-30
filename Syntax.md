@@ -4,7 +4,7 @@ tir
 tir [options] <input file>
 ```
 
-|columns|カラム2|
+|columns|d|
 |---|---|
 |あいうえおかきくけこ|改行したくない文章|
 
@@ -12,6 +12,9 @@ Option
 ===
 ```
 
+|columns|d|
+|---|---|
+|あいうえおかきくけこ|改行したくない文章|
 |columns|d|
 |---|---|
 |-bw beginning-word|d|
