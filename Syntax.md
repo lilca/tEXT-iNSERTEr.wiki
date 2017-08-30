@@ -7,7 +7,7 @@ tir [options] <input file>
 Options
 ===
 
-|||
+
 |---|---|
 |-bw beginning-word|d|
 |-cfg config-file|d|
