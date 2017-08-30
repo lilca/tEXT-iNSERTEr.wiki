@@ -4,7 +4,9 @@ Syntax
 $ tir [options] <input file>
 ```
 
-{!
+Option
+===
+```
 ! -bw beginning word !
 ! -cfg config file !
 ! -ew ending word !
@@ -13,7 +15,7 @@ $ tir [options] <input file>
 ! -o output file !
 ! -y !
 ! input file !
-!}
+```
 
 ```
 $ tirc <target directory>
