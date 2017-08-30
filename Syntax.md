@@ -6,13 +6,13 @@ $ tir [options] <input file>
 
 
 |-bw <beginning word>|
-|-cfg <config file>|
-|-ew <ending word>|
-|-h|
-|-makefile|
-|-o <output file>|
-|-y|
-|<input file>|
+|-cfg <config file>  |
+|-ew <ending word>   |
+|-h                  |
+|-makefile           |
+|-o <output file>    |
+|-y                  |
+|<input file>        |
 
 
 ```
