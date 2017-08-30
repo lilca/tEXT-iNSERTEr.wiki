@@ -7,9 +7,11 @@ tir [options] <input file>
 |---|---|
 |あいうえお
 かきくけこ|改行したくない文章|
+
 Option
 ===
 ```
+
 |columns|d|
 |---|---|
 |-bw beginning-word|d|
@@ -20,6 +22,7 @@ Option
 |-o output-file|d|
 |-y|d|
 |input file|d|
+
 ```
 
 tirc
