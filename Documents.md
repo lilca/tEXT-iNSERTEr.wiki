@@ -20,6 +20,6 @@ Copyright
 ===
 tEXT-iNSERTEr was originally designed and developed by Masayuki Ise (lilca) in 2014.
 
-Documents
+Contents
 ===
-[Please see 'doc' directory.](Contents)
+[Syntax](Syntax)
