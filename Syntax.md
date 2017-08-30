@@ -3,6 +3,7 @@ Syntax
 ```
 $ tir [options] <input file>
 ```
+
 |-bw <beginning word>||
 |-cfg <config file>||
 |-ew <ending word>||
