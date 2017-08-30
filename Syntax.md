@@ -1,7 +1,7 @@
 tir
 ===
 ```
-tir [options] <input file>
+'''tir''' [options] <input file>
 ```
 
 Options
