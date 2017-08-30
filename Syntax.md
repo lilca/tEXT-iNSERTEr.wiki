@@ -8,7 +8,7 @@ Options
 ===
 |||
 |---|---|
-|'''-bw''' beginning-word|d|
+|''-bw'' beginning-word|d|
 |-cfg config-file|d|
 |-ew ending-word|d|
 |-h|d|
