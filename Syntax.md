@@ -1,20 +1,20 @@
 Syntax
 ===
 ```
-$ tir [options] <input file>
+tir [options] <input file>
 ```
 
 Option
 ===
 ```
-! -bw beginning word !
-! -cfg config file !
-! -ew ending word !
-! -h !
-! -makefile !
-! -o output file !
-! -y !
-! input file !
+-bw beginning-word
+-cfg config-file
+-ew ending-word
+-h
+-makefile
+-o output-file
+-y
+input file
 ```
 
 ```
