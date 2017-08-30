@@ -4,11 +4,10 @@ tir
 tir [options] <input file>
 ```
 
-Option
+Options
 ===
 
-|columns|d|
-|---|---|
+|option|d|
 |-bw beginning-word|d|
 |-cfg config-file|d|
 |-ew ending-word|d|
