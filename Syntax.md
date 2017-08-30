@@ -1,5 +1,4 @@
-# tir
-Syntax
+tir
 ===
 ```
 tir [options] <input file>
@@ -18,9 +17,7 @@ Option
 input file
 ```
 
-# tirc
-
-Syntax
+tirc
 ===
 
 ```
