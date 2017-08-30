@@ -5,7 +5,7 @@ $ tir [options] <input file>
 ```
 
 
-|-bw <beginning word>|
+|-bw beginning word|
 |-cfg <config file>  |
 |-ew <ending word>   |
 |-h                  |
