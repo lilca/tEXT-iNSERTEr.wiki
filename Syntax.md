@@ -10,12 +10,10 @@ tir [options] <input file>
 
 Option
 ===
-```
 
 |columns|d|
 |---|---|
 |あいうえおかきくけこ|改行したくない文章|
-
 |columns|d|
 |---|---|
 |-bw beginning-word|d|
@@ -26,8 +24,6 @@ Option
 |-o output-file|d|
 |-y|d|
 |input file|d|
-
-```
 
 tirc
 ===
