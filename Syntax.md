@@ -1,3 +1,4 @@
+# tir
 Syntax
 ===
 ```
@@ -16,6 +17,11 @@ Option
 -y
 input file
 ```
+
+# tirc
+
+Syntax
+===
 
 ```
 $ tirc <target directory>
