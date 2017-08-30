@@ -27,6 +27,5 @@ $ tirc <target directory>
 [Back to the Contents](Contents)
 
 |カラム1|カラム2|
-|---|---|
 |あいうえお
 かきくけこ|改行したくない文章|
