@@ -24,7 +24,7 @@ tEXT-iNSERTEr was originally designed and developed by Masayuki Ise (lilca) in 2
 [Syntax](Syntax)
 ===
 
-[Stealth tag](Stealth tag)
+[Stealth tag](Stealth-tag)
 ===
 
 [Syntax](Syntax)
