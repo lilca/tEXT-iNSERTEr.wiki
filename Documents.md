@@ -17,10 +17,6 @@ tEXT-iNSERTEr was designed with strong focus on following:
   And
     *To convert binary file to base64 data and then insert it.
 
-Copyright
-===
-tEXT-iNSERTEr was originally designed and developed by Masayuki Ise (lilca) in 2014.
-
 [Syntax](Syntax)
 ===
 
@@ -35,3 +31,7 @@ Case Examples
   * [1. Into a HTML file, inserting HTML files](Example1)
   * [2. Multi-File & Nesting](Example2)
   * [3. Inserting config values](Example3)
+
+Copyright
+===
+tEXT-iNSERTEr was originally designed and developed by Masayuki Ise (lilca) in 2014.
