@@ -1,7 +1,7 @@
 tir
 ===
 ```
-tir [options] <input file>
+tir [options] input-file
 ```
 
 Options
@@ -15,7 +15,7 @@ Options
 |-makefile|Output dependency of the inserting for Makefile|
 |-o output-file|Define a output file path|
 |-y|Override output file|
-|input file|Define input file path|
+|input-file|Define input file path|
 
 tirc
 ===
