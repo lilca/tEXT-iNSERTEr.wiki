@@ -29,3 +29,9 @@ tEXT-iNSERTEr was originally designed and developed by Masayuki Ise (lilca) in 2
 
 [Reference Attributes](Reference-Attributes)
 ===
+
+Case examples
+===
+  * [1. Into a HTML file, inserting HTML files](Example1)
+  * [2. Multi-File & Nesting](Example2)
+  * [3. Inserting config values](Example3)
