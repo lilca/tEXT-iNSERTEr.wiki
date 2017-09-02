@@ -21,7 +21,13 @@ tirc
 ===
 
 ```
-$ tirc <target directory>
+$ tirc target-directory
 ```
 
-[Back to the Contents](Contents)
+Options
+===
+|||
+|---|---|
+|target-directory||
+
+[Back to the Top](Contents)
