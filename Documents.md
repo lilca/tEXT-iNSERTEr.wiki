@@ -3,9 +3,9 @@ What's tEXT-iNSERTEr
 
 tEXT-iNSERTEr is the tools for the inserting text hierarchically.<br>
 <br>
-tEXT-iNSERTEr has a executable file **`tir`** and a script **tirc**.<br>
-'tir' is a simple text-inserter with customizable tags. Customizable tags can reference local-file, variable and pipe stream.<br>
-'tirc' generates a Makefile from the dependencies of inserting text under the specified directory.<br>
+tEXT-iNSERTEr has a executable file **`tir`** and a script **`tirc`**.<br>
+`**tir**` is a simple text-inserter with customizable tags. Customizable tags can reference local-file, variable and pipe stream.<br>
+`**tirc**` generates a Makefile from the dependencies of inserting text under the specified directory.<br>
 
 Features
 ===
