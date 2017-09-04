@@ -17,6 +17,9 @@ tEXT-iNSERTEr was designed with strong focus on following:
   And
     *To convert binary file to base64 data and then insert it.
 
+[Install](Install)
+===
+
 [Syntax](Syntax)
 ===
 
