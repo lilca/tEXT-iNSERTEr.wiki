@@ -1,6 +1,7 @@
 **`Stealth Element`** insert text data written in **`ref`** attribute into the place where the it is described.
 The value of `ref` attribute must be enclosed in double quotation. 
 
+Example
 `/*[tir:begin] ref="home.txt" [end]*/`
 
 ---
