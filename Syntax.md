@@ -21,7 +21,7 @@ tirc
 ===
 
 ```
-$ tirc target-directory
+tirc target-directory
 ```
 
 Options
