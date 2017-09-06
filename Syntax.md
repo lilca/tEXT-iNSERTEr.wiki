@@ -16,7 +16,7 @@ Options
 |-o output-file|Define a output file path|
 |-y|Override output file|
 |input-file|Define input file path|
-
+---
 tirc
 ===
 
