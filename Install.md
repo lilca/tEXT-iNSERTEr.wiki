@@ -1,7 +1,8 @@
-Install
+From MacPorts
 ===
 ```
-$ sudo make install
+$ sudo port install tEXT-iNSERTEr
 ```
 
-[Back to the Contents](Contents)
+[Back to the Top](Documents)
+
