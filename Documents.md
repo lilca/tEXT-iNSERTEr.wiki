@@ -16,7 +16,7 @@ tEXT-iNSERTEr was designed with strong focus on following:
   3. ***Not*** to require regular expression
   4. To convert ***binary file to base64 data*** and then insert it.
 
-[Install & Uninstall](Install)
+[Install & Uninstall](Install-&-Uninstall)
 ===
 
 [Syntax](Syntax)
