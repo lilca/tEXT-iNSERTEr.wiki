@@ -22,8 +22,6 @@ tEXT-iNSERTEr was designed with strong focus on following:
 ===
 [Stealth Element](Stealth-Element)
 ===
-[Reference Attributes](Reference-Attributes)
-===
 [Config File](Config_File)
 ===
 Case Examples
