@@ -21,6 +21,6 @@ Using GitHub
 <br>
 
 **Uninstall**
-1. Remove `tir` and `tirc` in `/usr/local/bin`
+1. Remove `tir` and `tirc` in `/usr/local/bin`.
 ---
 [Back to the Top](Documents)
