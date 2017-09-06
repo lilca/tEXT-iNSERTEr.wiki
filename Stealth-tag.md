@@ -1,5 +1,5 @@
 **`<Stealth tag>`** ::= <br>
-  **`<Begining word>`** ***ref="*** **`<Referece text>`** ***"*** [ ***convert="base64"*** ] **`<Ending word>`**
+  **`<Begining word>`** ***ref="*** **`<Referece text>`** ***"*** &sp;[ ***convert="base64"*** ] **`<Ending word>`**
 <br><br>
 
 **`<Reference text>`** ::= <br>
