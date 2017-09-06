@@ -1,6 +1,10 @@
 **`<Stealth tag>`** ::= <br>
-  **`<Begining word>`** ***ref="*** **`<Referece text>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<Ending word>`**
+  **`<Begining Word>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<Ending Word>`**
 <br><br>
 
-**`<Reference text>`** ::= <br>
-( **`<File path>`** | **`<Configuration value>`** | **`<Pipe stream>`** )
+**`<Reference Path>`** ::= <br>
+( **`<File Path>`** | **`<Configuration Value>`** | **`<Pipe Stream>`** )
+<br><br>
+
+**`<Configuration Value>`** ::= <br>
+***#*** [ ***[*** **`<INI Section>`** ***]*** ] **`<INI value>`**
