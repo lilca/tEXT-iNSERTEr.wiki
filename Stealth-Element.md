@@ -9,11 +9,11 @@ Syntax
 ===
 
 **`<Stealth Element>`** ::=
-  **`<Begin Word>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<End Word>`**
+  **`<Begin Word>`** ***ref="*** **`<Referece Text>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<End Word>`**
 
 ___
 
-**`<Reference Path>`** ::=
+**`<Reference Text>`** ::=
 ( **`<File Path>`** | **`<Configuration Value>`** | **`<Pipe Stream>`** )
 
 ---
@@ -50,5 +50,7 @@ Attributes
 ref
 
 convert
+
+---
 
 [Back to the Top](Documents)
