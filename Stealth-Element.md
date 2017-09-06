@@ -31,7 +31,7 @@ ___
 Begin Word & End Word
 ===
 
-The Begin Word & End Word are defined by file suffix, default is as follow:
+The Begin Word & End Word are defined for each file suffix, default is as follows:
 
 |Suffix|Begin Word|End Word|
 |------|----------|--------|
@@ -39,6 +39,8 @@ The Begin Word & End Word are defined by file suffix, default is as follow:
 |htm(l) svg xml|<!--[tir:begin]|[tir:end]-->|
 |sh rb py r|#[tir:begin]|[tir:end]#|
 |other(e.g. c)|/*[tir:begin]|[tir:end]*/|
+
+In config file, Begin worshippers & End Word are changed.
 
 ---
 
