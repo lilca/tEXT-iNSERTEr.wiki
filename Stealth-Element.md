@@ -1,8 +1,8 @@
-**`Stealth Tag`** insert text data written in **`ref`** attribute into the place where the it is described.
+**`Stealth Element`** insert text data written in **`ref`** attribute into the place where the it is described.
 
 
 
-**`<Stealth tag>`** ::= <br>
+**`<Stealth Element>`** ::= <br>
   **`<Start tag>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<End tag>`**
 
 ---
