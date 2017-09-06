@@ -1,9 +1,9 @@
 **`Stealth Element`** insert text data written in **`ref`** attribute into the place where the it is described.
-
+`/*[tir:begin][end]*/`
 
 
 **`<Stealth Element>`** ::= <br>
-  **`<Start Tag>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<End Tag>`**
+  **`<Begin Word>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<End Word>`**
 
 ---
 
