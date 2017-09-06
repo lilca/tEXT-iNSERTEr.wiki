@@ -36,4 +36,4 @@ BSD-2-Clause
 
 Copyright
 ===
-tEXT-iNSERTEr was originally designed and developed by Masayuki Ise (lilca) in 2014.
+tEXT-iNSERTEr was designed and developed by Masayuki Ise (lilca) in 2014.
