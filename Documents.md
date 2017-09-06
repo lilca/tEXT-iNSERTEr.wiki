@@ -20,7 +20,7 @@ tEXT-iNSERTEr was designed with strong focus on following:
 ===
 [tir & tirc](tir-&-tirc)
 ===
-[Stealth Tag](Stealth-tag)
+[Stealth Element](Stealth-Element)
 ===
 [Reference Attributes](Reference-Attributes)
 ===
