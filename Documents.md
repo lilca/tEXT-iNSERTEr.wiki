@@ -24,7 +24,7 @@ tEXT-iNSERTEr was designed with strong focus on following:
 ===
 [Config File](Config_File)
 ===
-Case Examples
+Examples
 ===
   * [1. Into a HTML file, inserting HTML files](Example1)
   * [2. Multi-File & Nesting](Example2)
