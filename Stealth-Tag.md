@@ -1,4 +1,4 @@
-`Stealth Tag` insert text data written in `ref attribute` into the place where the it is described.
+**`Stealth Tag`** insert text data written in **`ref`** attribute into the place where the it is described.
 
 
 
