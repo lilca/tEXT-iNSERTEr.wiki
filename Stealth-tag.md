@@ -3,4 +3,4 @@
 <br>
 <br>
 **`<Stealth tag>`** ::= <br>
-  **`<Begining word>`** ***ref="*** ( ***`<File path>`*** | ***`<Configuration value>`*** | ***`<Pipe stream>`*** ) ***"*** [ ***convert="base64"*** ] ***`<Ending word>`***
+  **`<Begining word>`** ***ref="*** ( **`<File path>`** | **`<Configuration value>`** | **`<Pipe stream>`** ) ***"*** [ ***convert="base64"*** ] **`<Ending word>`**
