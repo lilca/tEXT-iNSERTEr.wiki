@@ -3,7 +3,7 @@
 
 
 **`<Stealth tag>`** ::= <br>
-  **`<Begining Word>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<Ending Word>`**
+  **`<Start tag>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<End tag>`**
 
 ---
 
