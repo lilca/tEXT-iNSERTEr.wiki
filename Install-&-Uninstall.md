@@ -18,7 +18,8 @@ Using GitHub
 3. Change the current directory to the unzipped directory with the Makefile.
 4. Execute `make`.
 5. Execute `make install`.
+<br>
 **Uninstall**
-
+1. Remove `tir` and `tirc` in `/usr/local/bin`
 ---
 [Back to the Top](Documents)
