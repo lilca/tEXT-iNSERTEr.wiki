@@ -1,2 +1,2 @@
-&lt;Stealth tag> ::=
-  &lt;Begin word> ref=(&lt;File path>|&lt;Configuration value>|&lt;Pipe stream> [convert="base64"]&lt;End word>
+**&lt;Stealth tag>** ::= <br>
+  **&lt;Begining word>** ref="**(** **&lt;File path>** **|** **&lt;Configuration value>** **|** **&lt;Pipe stream>**" **[** convert="base64" **]** **&lt;Ending word>**
