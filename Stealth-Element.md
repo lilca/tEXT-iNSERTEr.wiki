@@ -11,7 +11,7 @@ Syntax
 **`<Stealth Element>`** ::= <br>
   **`<Begin Word>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<End Word>`**
 
-***
+___
 
 **`<Reference Path>`** ::= <br>
 ( **`<File Path>`** | **`<Configuration Value>`** | **`<Pipe Stream>`** )
