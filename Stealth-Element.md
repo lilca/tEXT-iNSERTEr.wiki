@@ -8,22 +8,22 @@ Example:`/*[tir:begin] ref="home.txt" [end]*/`
 Syntax
 ===
 
-**`<Stealth Element>`** ::= <br>
+**`<Stealth Element>`** ::=
   **`<Begin Word>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<End Word>`**
 
 ___
 
-**`<Reference Path>`** ::= <br>
+**`<Reference Path>`** ::=
 ( **`<File Path>`** | **`<Configuration Value>`** | **`<Pipe Stream>`** )
 
 ---
 
-**`<Configuration Value>`** ::= <br>
+**`<Configuration Value>`** ::=
 ***#*** [ ***[*** **`<INI Section>`** ***]*** ] **`<INI Value>`**
 
 ---
 
-**`<Pipe Stream>`** ::= <br>
+**`<Pipe Stream>`** ::=
 ***>*** **`<Shell Command>`**
 
 ---
