@@ -1,11 +1,10 @@
 From MacPorts
 ===
-Install
+**Install**
 ```
 sudo port install tEXT-iNSERTEr
 ```
-
-Uninstall
+**Uninstall**
 ```
 sudo port uninstall tEXT-iNSERTEr
 sudo port clean --dist tEXT-iNSERTEr
@@ -13,13 +12,13 @@ sudo port clean --dist tEXT-iNSERTEr
 ---
 Using GitHub
 ===
-Install
+**Install**
 1. Download zipped file from here.[(https://github.com/lilca/tEXT-iNSERTEr)](https://github.com/lilca/tEXT-iNSERTEr)
 2. Unzip the downloaded file to chosen directory.
 3. Change the current directory to the unzipped directory with the Makefile.
 4. Execute `make`.
 5. Execute `make install`.
-Uninstall
+**Uninstall**
 
 ---
 [Back to the Top](Documents)
