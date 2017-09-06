@@ -3,6 +3,7 @@ The value of `ref` attribute must be enclosed in double quotation.
 
 `/*[tir:begin] ref="home.txt" [end]*/`
 
+---
 The syntax of **`Stealth Element`** is the flow:
 ---
 **`<Stealth Element>`** ::= <br>
