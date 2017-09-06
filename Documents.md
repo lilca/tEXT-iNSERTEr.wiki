@@ -30,6 +30,9 @@ Case Examples
   * [2. Multi-File & Nesting](Example2)
   * [3. Inserting config values](Example3)
 
+License
+===
+BSD 2-Clause
 Copyright
 ===
 tEXT-iNSERTEr was originally designed and developed by Masayuki Ise (lilca) in 2014.
