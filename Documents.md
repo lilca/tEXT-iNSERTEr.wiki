@@ -32,7 +32,7 @@ Case Examples
 
 License
 ===
-BSD 2-Clause
+BSD-2-Clause
 
 Copyright
 ===
