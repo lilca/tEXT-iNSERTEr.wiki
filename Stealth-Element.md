@@ -31,5 +31,8 @@ ___
 Begin Word & End Word
 ===
 
+|Suffix|Begin Word|End Word|
+|------|----------|--------|
+|cfg   |;[tir:begin]|[tir:end];|
 
 [Back to the Top](Documents)
