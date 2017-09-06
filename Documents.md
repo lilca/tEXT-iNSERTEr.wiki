@@ -19,7 +19,7 @@ tEXT-iNSERTEr was designed with strong focus on following:
 [Install & Uninstall](Install-&-Uninstall)
 ===
 
-[Syntax](Syntax)
+[tir & tirc](tir-&-tirc)
 ===
 
 [Stealth Tag](Stealth-tag)
