@@ -31,7 +31,7 @@ ___
 Begin Word & End Word
 ===
 
-The Begin Word & End Word are defined for each file suffix, default is as follows:
+The begin word & the end word are defined for each file suffix, default is as follows:
 
 |Suffix|Begin Word|End Word|
 |------|----------|--------|
@@ -40,8 +40,8 @@ The Begin Word & End Word are defined for each file suffix, default is as follow
 |sh rb py r|#[tir:begin]|[tir:end]#|
 |other(e.g. c)|/*[tir:begin]|[tir:end]*/|
 
-In **Config File**, Begin word & End Word are changed.
-
+In config-file, begin-word & end-word are changed.
+(See [Config File](Config_File))
 ---
 
 [Back to the Top](Documents)
