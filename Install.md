@@ -10,6 +10,6 @@ Using GitHub
 2. Unzip the downloaded file to chosen directory.
 3. Change the current directory to the unzipped directory with the Makefile.
 4. Execute `make`.
-5. Execute `make install`
+5. Execute `make install`.
 ---
 [Back to the Top](Documents)
