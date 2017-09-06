@@ -5,7 +5,7 @@ Example:`/*[tir:begin] ref="home.txt" [end]*/`
 
 ---
 
-**`Stealth Element`**  Syntax
+Syntax
 ===
 
 **`<Stealth Element>`** ::= <br>
