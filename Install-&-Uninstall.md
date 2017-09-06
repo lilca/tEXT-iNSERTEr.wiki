@@ -1,7 +1,14 @@
 From MacPorts
 ===
+Install
 ```
 sudo port install tEXT-iNSERTEr
+```
+
+Uninstall
+```
+sudo port uninstall tEXT-iNSERTEr
+sudo port clean --dist tEXT-iNSERTEr
 ```
 ---
 Using GitHub
