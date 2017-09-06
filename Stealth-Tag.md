@@ -1,3 +1,7 @@
+Stealth Tag
+
+
+
 **`<Stealth tag>`** ::= <br>
   **`<Begining Word>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<Ending Word>`**
 
