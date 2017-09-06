@@ -19,6 +19,7 @@ Using GitHub
 4. Execute `make`.
 5. Execute `make install`.
 <br>
+
 **Uninstall**
 1. Remove `tir` and `tirc` in `/usr/local/bin`
 ---
