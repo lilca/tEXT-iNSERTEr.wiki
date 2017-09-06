@@ -38,4 +38,6 @@ Begin Word & End Word
 |sh rb py r|#[tir:begin]|[tir:end]#|
 |other(e.g. c)|/*[tir:begin]|[tir:end]*/|
 
+---
+
 [Back to the Top](Documents)
