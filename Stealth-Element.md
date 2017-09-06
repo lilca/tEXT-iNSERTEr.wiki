@@ -34,5 +34,8 @@ Begin Word & End Word
 |Suffix|Begin Word|End Word|
 |------|----------|--------|
 |cfg   |;[tir:begin]|[tir:end];|
+|htm(l) svg xml|<!--[tir:begin]|[tir:end]-->|
+|sh rb py r|#[tir:begin]|[tir:end]#|
+|other(e.g. c)|/*[tir:begin]|[tir:end]*/|
 
 [Back to the Top](Documents)
