@@ -8,3 +8,7 @@
 
 **`<Configuration Value>`** ::= <br>
 ***#*** [ ***[*** **`<INI Section>`** ***]*** ] **`<INI value>`**
+<br><br>
+
+**`<Pipe Stream>`** ::= <br>
+***>*** **`<Shell Command>`**
