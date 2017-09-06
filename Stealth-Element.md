@@ -40,7 +40,7 @@ The begin word & the end word are defined for each file suffix, default is as fo
 |sh rb py r|#[tir:begin]|[tir:end]#|
 |other(e.g. c)|/*[tir:begin]|[tir:end]*/|
 
-In config-file, begin-word & end-word are changed. (See [Config File](Config_File))
+They are changed using config file. (See [Config File](Config_File))
 
 ---
 
