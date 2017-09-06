@@ -3,7 +3,7 @@
 
 
 **`<Stealth Element>`** ::= <br>
-  **`<Start tag>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<End tag>`**
+  **`<Start Tag>`** ***ref="*** **`<Referece Path>`** ***"*** &nbsp;[ ***convert="base64"*** ] **`<End Tag>`**
 
 ---
 
@@ -13,7 +13,7 @@
 ---
 
 **`<Configuration Value>`** ::= <br>
-***#*** [ ***[*** **`<INI Section>`** ***]*** ] **`<INI value>`**
+***#*** [ ***[*** **`<INI Section>`** ***]*** ] **`<INI Value>`**
 
 ---
 
