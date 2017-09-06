@@ -1,5 +1,6 @@
 **`Stealth Element`** insert text data written in **`ref`** attribute into the place where the it is described.
-`/*[tir:begin][end]*/`
+
+`/*[tir:begin] ref="home.txt" [end]*/`
 
 
 **`<Stealth Element>`** ::= <br>
