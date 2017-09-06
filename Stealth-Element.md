@@ -31,6 +31,8 @@ ___
 Begin Word & End Word
 ===
 
+The Begin Word & End Word are defined by file suffix, default is as follows:
+
 |Suffix|Begin Word|End Word|
 |------|----------|--------|
 |cfg   |;[tir:begin]|[tir:end];|
