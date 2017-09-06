@@ -17,13 +17,13 @@ tEXT-iNSERTEr was designed with strong focus on following:
   4. To convert ***binary file to base64 data*** and then insert it.
 
 [Install & Uninstall](Install-&-Uninstall)
-
+===
 [tir & tirc](tir-&-tirc)
-
+===
 [Stealth Tag](Stealth-tag)
-
+===
 [Reference Attributes](Reference-Attributes)
-
+===
 Case Examples
 ===
   * [1. Into a HTML file, inserting HTML files](Example1)
