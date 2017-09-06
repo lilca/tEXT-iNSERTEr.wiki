@@ -11,10 +11,10 @@ Features
 ===
 
 tEXT-iNSERTEr was designed with strong focus on following:
-  1. To work at various text file format
-  2. To cover nesting structure of reference file
-  3. Not to require regular expression
-  4. To convert binary file to base64 data and then insert it.
+  1. To work at **various text file format**
+  2. To cover **nesting structure** of reference file
+  3. **Not** to require regular expression
+  4. To convert **binary file to base64 data** and then insert it.
 
 [Install](Install)
 ===
